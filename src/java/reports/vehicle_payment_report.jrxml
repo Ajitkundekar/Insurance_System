@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="8a9ce1e0-757f-4254-96bb-a63828be9b50">
+	<property name="ireport.zoom" value="1.6105100000000008"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select *  from buy_v_policy]]>
+	</queryString>
+	<field name="id" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="p_id" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="policy_id" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="policy_name" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="holder_name" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="car_name" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="car_price" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="engin_cc" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="car_no" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="policy_category" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="p_price" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="start_date" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="end_date" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch">
+			<staticText>
+				<reportElement x="256" y="0" width="197" height="30" uuid="2c28fac6-5e82-4493-afd6-a70725afdb88"/>
+				<textElement textAlignment="Center">
+					<font size="18" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Vehicle Policys]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="26" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="2" width="16" height="20" uuid="819b9e59-0aff-46d0-ae86-e2c43a5561e6"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="116" y="2" width="75" height="20" uuid="d32adb9b-e08b-41c9-b7db-588eba7c9572"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Policy Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="16" y="2" width="100" height="20" uuid="984462d5-296e-4844-91c2-fc1b0dab599b"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Holder Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="256" y="2" width="71" height="20" uuid="ba1889ad-d2f5-44d1-9bdb-973a0e6bc130"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Car Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="327" y="2" width="68" height="20" uuid="7d025453-6780-46a8-96c6-0b6c728a0d8c"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Car Price]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="395" y="2" width="102" height="20" uuid="5fc2cf70-145e-43cd-9f2f-f7ed76c7e903"/>
+				<textElement>
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Engine Power CC]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="497" y="2" width="71" height="20" uuid="cc3b5106-4fd2-4aa1-a706-f61043243633"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Car No]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="191" y="2" width="65" height="20" uuid="6d75bb4b-7ab1-4250-83e2-d1afbd3f381a"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Category]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="568" y="2" width="86" height="20" uuid="ead19441-b123-407f-b006-28b5426973a3"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Buy Price]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="654" y="0" width="83" height="20" uuid="10a7796f-ef52-4924-9eb0-001d2da25078"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Start Date]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="737" y="0" width="65" height="20" uuid="58803f9d-4325-4ee4-9d78-49042ddccafb"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[End Date]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="22" width="791" height="1" uuid="80a04c81-0758-4f7a-ad12-2e24f5dac9ac"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="33" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="16" height="20" uuid="429543c2-2c2b-4093-8a0d-77f6c5268bf5"/>
+				<textFieldExpression><![CDATA[$F{p_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="116" y="0" width="75" height="20" uuid="8ece15ba-38cd-498c-9faf-af7f899f4a44"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{policy_name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="16" y="0" width="100" height="20" uuid="5ef1c181-c2dc-4deb-bb3c-bf724c37e84f"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{holder_name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="256" y="1" width="71" height="20" uuid="0fa9c0f3-f55a-478d-bc0c-ce98efc40d45"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{car_name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="327" y="0" width="68" height="20" uuid="d6f47981-1eb7-4711-9bf5-ce170f05701a"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{car_price}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="395" y="1" width="102" height="20" uuid="67b9a4a5-3664-4689-8584-1bb88a36f155"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{engin_cc}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="497" y="1" width="71" height="20" uuid="f78a9e9f-b5e5-4083-9a93-5d7ae50081cc"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{car_no}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="191" y="0" width="65" height="20" uuid="8daf9629-0019-49fd-b915-1c095cbf7774"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{policy_category}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="568" y="0" width="86" height="20" uuid="62cb88ea-1b3e-47d6-bdcd-dbe9a03d73a1"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{p_price}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="654" y="0" width="83" height="20" uuid="eab867a2-4f8b-4b6d-bb55-db21c283ca27"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{start_date}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="737" y="1" width="65" height="20" uuid="41194dbf-8d8e-46d0-86ec-09ca7f47c827"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{end_date}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>

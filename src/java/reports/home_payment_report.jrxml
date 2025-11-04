@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e8d468dc-69db-4b0a-8300-0d05ab98d7b5">
+	<property name="ireport.zoom" value="1.1000000000000005"/>
+	<property name="ireport.x" value="206"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from buy_home_policy]]>
+	</queryString>
+	<field name="id" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="p_id" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="p_name" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="holder_name" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nominee" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="category" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="approx_home_price" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="p_price" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="start_date" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="end_date" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="cover_type" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch">
+			<staticText>
+				<reportElement x="327" y="0" width="114" height="23" uuid="dd9174d4-3647-4415-bd6f-cde3582687d4"/>
+				<textElement textAlignment="Center">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Home Policy ]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="35" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="28" height="20" uuid="1e8282d0-0870-4f0e-a983-1ebab91c1f63"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[p_id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="146" y="2" width="100" height="20" uuid="0b6d5b26-60c6-450e-9095-07c14008be18"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Policy Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="28" y="2" width="118" height="20" uuid="a84254e0-a630-4a22-9001-01603c89e152"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Holder Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="562" y="2" width="100" height="20" uuid="699fb606-7e44-422e-bf7c-de5a639eaba3"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[nominee]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="246" y="0" width="81" height="20" uuid="77b488bb-9b81-4b5b-9343-df465c8811f7"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[category]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="402" y="2" width="90" height="20" uuid="4e0d7fb0-5562-4221-9b68-702798cee3b8"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Approx Home Price]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="492" y="0" width="70" height="20" uuid="56c31074-3e95-4d80-ac5a-0db593269162"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Policy Price]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="327" y="2" width="75" height="20" uuid="0e402928-f5ad-4fd6-8b64-7a2ee8843ea3"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Cover Type]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="662" y="2" width="62" height="20" uuid="32648512-6c45-43e7-ac24-31019ade66a6"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Srart Date ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="724" y="2" width="62" height="20" uuid="8e3f29a5-cff3-4c9f-88cc-e85f6fe1f1de"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[End Date]]></text>
+			</staticText>
+			<line>
+				<reportElement x="8" y="24" width="794" height="1" uuid="58fa56a2-75a9-4216-ae28-557d29dbef16"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="39" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="3" width="28" height="17" uuid="0d62663f-480b-43bf-a25a-d26b510bdbf4"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{p_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="146" y="0" width="100" height="20" uuid="9ffec421-1710-429d-83ad-a50ee19f8383"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{p_name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="28" y="0" width="118" height="20" uuid="db9a9424-c204-43b2-9bb2-5a3b80cb022d"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{holder_name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="562" y="3" width="100" height="17" uuid="956256fc-26de-4415-ba7a-2451c55929ac"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{nominee}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="246" y="0" width="81" height="20" uuid="8249866e-e12b-4762-a734-5b25797c9a2b"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{category}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="403" y="3" width="89" height="17" uuid="c6f74058-9195-4595-b2f3-a309a7ed6b3d"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{approx_home_price}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="492" y="3" width="70" height="17" uuid="d944c8fe-5663-4b76-923a-6cbc214d5e3a"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{p_price}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="327" y="3" width="75" height="17" uuid="75f95f46-5d17-487e-bc10-6141d8427e7d"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{cover_type}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="662" y="0" width="62" height="20" uuid="c58ae422-d6f2-4b5e-b1d3-76731fa807f6"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{start_date}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="724" y="0" width="62" height="20" uuid="b1c563f4-771b-4cab-9b58-b5fefa5dfad6"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{end_date}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>

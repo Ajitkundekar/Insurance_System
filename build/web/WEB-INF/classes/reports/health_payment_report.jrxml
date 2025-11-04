@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="b5d82de5-5690-4ba6-a941-540efd59625a">
+	<property name="ireport.zoom" value="0.7513148009015781"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from health_payment]]>
+	</queryString>
+	<field name="id" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="p_id" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="p_name" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="holder_name" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="insured_person" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="relation" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nommine_name" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="coverprice" class="java.lang.Float">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="price" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="startdate" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="end_date" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="22" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="45" splitType="Stretch">
+			<staticText>
+				<reportElement x="339" y="0" width="100" height="20" uuid="2e408f63-432b-4e93-9b72-347d99e1f6da"/>
+				<textElement textAlignment="Center">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Health Policy ]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="31" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="52" height="20" uuid="1c4a6694-475d-4a4a-a3c5-47e9f6cf800d"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Holder id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="164" y="2" width="100" height="20" uuid="249b1d20-741d-495e-92a9-93aaaf01aee3"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Policy Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="52" y="2" width="100" height="20" uuid="e850cb65-ed1f-4406-9b2d-df09ebc43f44"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Holder Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="264" y="0" width="100" height="20" uuid="f55573d2-0c62-4e66-968b-089f7ef90835"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Insured Person]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="364" y="2" width="86" height="20" uuid="433ee7c1-7593-488c-acd8-cc254d987b77"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Relation]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="450" y="2" width="100" height="20" uuid="320c318c-7a80-4efc-afbd-07a66c828f08"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nominee Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="550" y="2" width="82" height="20" uuid="307b8f9d-08b6-4b72-b7b7-c405ab366d25"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Cover Price]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="632" y="2" width="100" height="20" uuid="7ddb0efa-9465-4a2f-b9eb-3d1a22dc88f2"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Start Date]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="732" y="2" width="100" height="20" uuid="fc8d92e6-e767-40c4-b718-d90b8c5d1db6"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[End Date]]></text>
+			</staticText>
+			<line>
+				<reportElement x="2" y="24" width="800" height="1" uuid="c6cfc031-6a17-4c37-ab06-4059675f3a69"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="22" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="52" height="20" uuid="5a53b7d0-ac90-4783-b245-ccdd737fa571"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{p_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="164" y="0" width="100" height="20" uuid="a19167f6-c958-4f77-9473-d978afa4fbc0"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{p_name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="52" y="2" width="100" height="20" uuid="e2a3165f-d082-4839-9656-b49db8124398"/>
+				<textElement textAlignment="Center">
+					<font isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{holder_name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="264" y="0" width="100" height="20" uuid="898792b5-38eb-4ae2-a9da-3990a02bf2f9"/>
+				<textFieldExpression><![CDATA[$F{insured_person}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="364" y="0" width="86" height="20" uuid="890628c8-e9d3-4746-9075-10cd6c418b19"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{relation}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="450" y="0" width="100" height="20" uuid="72e35197-a6b8-4496-90dc-108394d95e46"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{nommine_name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="550" y="0" width="82" height="20" uuid="f0137ec4-a3df-4675-add1-883291a77d46"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{coverprice}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="632" y="0" width="100" height="20" uuid="8a8ee301-4862-4749-974f-317d603d3013"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{startdate}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="732" y="0" width="100" height="20" uuid="f350a020-f4b0-4d5b-9c0d-fc2ca6a984dc"/>
+				<textFieldExpression><![CDATA[$F{end_date}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>

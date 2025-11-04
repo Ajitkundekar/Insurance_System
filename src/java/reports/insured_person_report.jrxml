@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="2ba05899-5f0b-474b-a355-a243bccce921">
+	<property name="ireport.zoom" value="1.7715610000000015"/>
+	<property name="ireport.x" value="730"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="par1" class="java.lang.Integer"/>
+	<parameter name="par2" class="java.lang.Integer"/>
+	<queryString language="SQL">
+		<![CDATA[select * from healt_insured_p]]>
+	</queryString>
+	<field name="id" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="D_id" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="pname" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="prelation" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="gender" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="dob" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="height" class="java.lang.Float">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="weight" class="java.lang.Float">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="28" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="39" splitType="Stretch">
+			<staticText>
+				<reportElement x="10" y="0" width="170" height="35" uuid="7248445e-e724-4ced-8736-a10ae67a5f87"/>
+				<textElement>
+					<font size="14"/>
+				</textElement>
+				<text><![CDATA[Insured Person Details :-]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="30" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="1" width="65" height="20" uuid="390d1adc-beec-463c-9373-762b7cd19899"/>
+				<textElement textAlignment="Center">
+					<font size="10" isBold="true"/>
+				</textElement>
+				<text><![CDATA[    ID]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="70" y="0" width="157" height="20" uuid="426e708a-7248-413d-bcec-ad294ee13a24"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Insured Person Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="227" y="0" width="110" height="20" uuid="ad6fb95c-816a-4b4c-a4ee-19b9f0c56aca"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Relation With Holder]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="337" y="0" width="100" height="20" uuid="f484b765-f05d-469d-858a-4daf13324b65"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Gender]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="437" y="0" width="40" height="20" uuid="a72a0dc3-1a77-4cc7-8cd2-85282a932549"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[DOB]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="511" y="0" width="90" height="20" uuid="967ea896-9df3-466f-96c6-bdf4a164db96"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Height]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="615" y="0" width="100" height="20" uuid="1af19020-5bd9-47ab-aa68-c23e1a67f0f0"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Weight]]></text>
+			</staticText>
+			<line>
+				<reportElement x="-31" y="21" width="729" height="1" uuid="e234b5a5-3314-4f5c-bf6f-fd6954e92181"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="29" splitType="Stretch">
+			<textField>
+				<reportElement x="80" y="0" width="100" height="20" uuid="3237d73e-dcc0-4b1c-9e32-c3585f33bf48"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{pname}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="15" y="0" width="65" height="20" uuid="ee88e545-ee8e-4f16-a20c-0b0a3d705cb1"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{D_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="227" y="0" width="100" height="20" uuid="6073533e-4684-4c09-a2d1-b98d3ada32d8"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{prelation}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="337" y="0" width="100" height="20" uuid="028088da-d379-4c86-9a6c-2356cf2ee2b2"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{gender}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="437" y="0" width="40" height="20" uuid="1fab01ea-31a1-4d2d-84dc-0d70e8748046"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{dob}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="511" y="0" width="90" height="20" uuid="822628ff-ca4f-4f0c-8c92-ca4d2d4f94d3"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{height}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="615" y="0" width="100" height="20" uuid="c2ca3a90-0465-45a6-b10d-58066ce073b5"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{weight}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>

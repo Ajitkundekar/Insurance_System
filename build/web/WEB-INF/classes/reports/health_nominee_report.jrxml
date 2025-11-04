@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="0ddbaed3-70c3-4460-9abc-d40a0dada714">
+	<property name="ireport.zoom" value="1.100000000000001"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="parameter1" class="java.lang.Integer"/>
+	<queryString language="SQL">
+		<![CDATA[select * from health_nominee where id= $P{parameter1}]]>
+	</queryString>
+	<field name="id" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nom_id" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="txt_Nominee_Name" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="txt_Relation_With_Nominee" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="txt_Dob" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="txt_Age" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="48" splitType="Stretch"/>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch">
+			<staticText>
+				<reportElement x="12" y="0" width="156" height="25" uuid="694fbbf1-8f5c-4f6d-8f3a-5d178739584e"/>
+				<textElement>
+					<font size="16"/>
+				</textElement>
+				<text><![CDATA[Nominee Details :-]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="27" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="2" width="100" height="20" uuid="ca803d59-de49-438e-9852-6df44536c2dc"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="140" y="2" width="100" height="20" uuid="604de92e-e06a-4331-bad2-d68f0b016cfa"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nominee Name]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="314" y="1" width="100" height="20" uuid="3f86c4a5-b1c1-4959-bbbe-793796572de7"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Relation]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="449" y="1" width="100" height="20" uuid="742efffa-0699-45fb-9384-5a0e5e32811a"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[DOB]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="601" y="1" width="100" height="20" uuid="c84216ef-32f7-42d8-8b67-8ac47497598f"/>
+				<textElement textAlignment="Center">
+					<font isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nominee Age]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="21" width="751" height="1" uuid="f3bbe5ee-5fb9-47c9-8ec5-6e1f2726b9b1"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="30" splitType="Stretch">
+			<textField>
+				<reportElement x="40" y="0" width="100" height="20" uuid="9ea4af84-6988-4d85-97d5-882fd4344339"/>
+				<textFieldExpression><![CDATA[$F{nom_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="168" y="4" width="147" height="20" uuid="38080153-5baa-4c3f-a0ef-0026e2e3fbf5"/>
+				<textFieldExpression><![CDATA[$F{txt_Nominee_Name}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="349" y="4" width="100" height="20" uuid="5c068e17-e557-4485-bad9-1d263a84c4e2"/>
+				<textFieldExpression><![CDATA[$F{txt_Relation_With_Nominee}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="490" y="4" width="41" height="20" uuid="0ebb0ac9-ceea-43b2-91f5-be240e3c2ba2"/>
+				<textFieldExpression><![CDATA[$F{txt_Dob}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="640" y="4" width="100" height="20" uuid="1cc3780e-a743-4e9b-b827-4d193e9cab24"/>
+				<textFieldExpression><![CDATA[$F{txt_Age}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>
